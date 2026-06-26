@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pup Trainer">
+<title>Bernedoodle 12-Week Training</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABk0lEQVR42mNkQAOy80r/M9AQPE7qZkTmM9HTcmx2MNHTcmx2MdHbcnRHMA6E5TjTwKgDSAUXfAsYLvgWUOQAFnI0vU+fzPDw2V0Uh8hLKTMIzsylnQPep08mSQ2xjmGiluXk6mGiheWk6GUhVkO/LwecXbj5B9FqsJmJHD3wggiX5ciGIoOgmVdR+OvStbGqw+VYmCOYKA1mSqOH6HLg0XsOOEb3MYyNroYYwMjDykGwLii0EWBgYGBgaNr3nIGBgYGhzkmSof/IB5LVUFQSohv28NldFIxNDdUKosnH3zEU2ggx8LJxMhTaCDBMPv6OoV9KGdUg5n8YaojxH1FRALMABv78ZWKQ4edhYGBgYHjy8QtONVQtiu8+vg9ny6P5nhQ1VKmM0H1O9+oYuSbEJ0aUA8ipQmHBi5wDiA1y9NKQiVRLkX0rL6WM4hhS4x8eBfhCAVkO3RHo5QC6GmLMZcKnGCaG7ghsPkQXx6YXb21IjXqenPTEOFAdE1g/kQlbh5FelqOkAXo6AtkuJnxdZ3p0zwHRO80ENdNYHQAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA1UlEQVR42mNkgALZeaX/GUgAj5O6GRkYGBiYyNGMrIeRHM3IgAmf5AXfAoYLvgXkGfA+fTJWNjpgwacRm7jgzFzsBiBr7PflQFEE4xdu/oFhEBM2zY/ec2C44NF7DhSD4Xp4WDn+I+NaR4n/MPD29dP/b18/RZFDV8/Iw8qBMxpl+HkYnnz8QnosPHx2lygxgumAkO0MDAwMTOjRwsDAwCAvpYxi48NndxnkpZQx1AnOzIVEo+DMXIb36ZNR4hjZEHkpZRQ5ZLWM5GYmWI5kQs6a5GRnAJPibilZmJG5AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAIJUlEQVR42u2dsW4dRRSG9w4WAgQioSPCipBfgBYpFSVSXiINlSVSpKVI6yJIrtzkJSJRpkJKywtcWZaR0wUQCCIEhGqj6/XO3ZndM7Nnzvl+yYWv7d05M9/995/Z8d5Nt6IOnz560yFzunxwslnr3BvgRZYg3wAxsgT3BpCRJbA3gIwsgb0BZGQJ7ADMSIskWArAjCxBvQFkZCmCBGBGltw6ADOyBHUAZmQJ6gDMyBLUAZiRJagD3YQsKeDOyJJLB2BGlqAOwIwsQU2GRrYzNO6MWnZpHBrZdWjcGbXu0jg0sunQuDOy4NI4NLKboREyATRxA1mJHTg0InIgBNAIATRCedowIUQ4NEIAjRBAIwTQCKARAmiEABohgEYIoJFDHdAF5fTT/W9HX//i2fd0Dg5tA+apnyGAbgpmoAZoczADNUAjBNAIoFGluEHsAGjV+uWb01X+Fl0X69BCAF5cbWcf7+Jq2929c3Tj9dtnx3Q2QOtyX8nzAvi0+J9CAYiXuPOuxlw6JuDGoU1l2d22AjdAm5qU9e0HbOdAW1tdAGynGVoSZKn8PCdHk7OdO7S39V6Pjn0AyIBtSQGYuUIBNANInxA5GDQiCA4NzPSVX6CBmT4LDAyy1HeBAUGW+jAwEMhSXwYGAFnq00DHI0t9e6Chc3LXQ4G5DtQlxqX02neR3XZLgJsqWBvMmnfbSajkeJSAWxRoSdjGitXozNaBrjEWkmCLAF0StL5YrTHDA9C1xkEC7APNMM/NcmN6cv+9pN97+Ox1U1m3Zl0tjPUih9Y+OUsd7CUQrOHQNerSnNuLAK0V5qWDPQeCGo8xWKOuFqEOwLz+sb3WVYKxbIfWCHPtQRm6WimHXruuFp06ALPOc1qtq7RTh5Zh1iKJpTaty3WtQR1ahplcS6YWmRR6h7lkG6zWVUtB6p2BkAaXDsC8fo4mP8tBzUdSrAw1MFeKHLgzatGlXT5O99EPf+79+cnXHyxy6dQbLUvduWQdrWr0TmEr7pw7G58CIBeIJfs7luzbkK4jpy5NGruL2DTQqVDnApACxJKdeHN31JWoo1WYY0CbjxwxCI6//GT09dMXr0aPMefy3YPbg70kYqxZR9ORo8XJYMylxyCIAZACRA9DLRfr6ypVR8vuHHNpE0CPgT2EIBWAKSD++bfuSufBO/8VqWMX6hZBjgEdrMC8b2BSIXj8/GX3+PlLEYBKKLeO3Vpif9syzGPMXnNoK2vPu64WG8gnP/567fvf//7r2vffffVp1OFquXRKHcNahnUMa1mjjpou7fJO4RTMvcu1VstYHS3VIiFzQE+52hDmOZf7Ya7VcpXRWMdqQHu41R0D4KN33997mW6llrE6WqhFMkezOWkEhhgYrdXRei2zrmygbG/wvUFsOkMj3wJoZEqbw6eP3libEO5bIUhZGXh479aN11LWb+c+nyO2x0NixWZYi8V16F63z479ZeiH927tBWEM5pikHjAzPE7qJibJWogcirXrPGObc2IDHXt99xjby/Pu4mor/pDGIeAXV9tue3m+t47cWiy789urmod37emLVzcu2anuFQNJSx2ptWiqA6BnuvRuBu0HdMm2y13HnJuTc519e3neHR1+LlqHVXc279BDqFOAiDlZLsyxHDwH7CHUS+qwDLOLyDEGde4lOBXmnP9I2f3dFLjHoM6twzrMbjJ0P5C5m3FKgLzEtfv2jIHtHWRXQOeCnRMvehg/+/jDGz/7+bc/ssFOdesUsD2B7BLosYFesvy2D+b+9VJQx9543p/E5PrWd0mYd6Gee+zaNQG0c5hLCqgBmgEHan9ALx3ooXNOZeTcDC15JfAINdtHBRSDdgnMaJ5crXKUdCyt8F5cbV2tfISuk/nQcITWVM+wm8jheebvqXYytGI4vK8pAzQCaFxVp3O22GZVQDMx1AMIUWPehJDIoRA8YCZymIEamJeLR4EJgjj3BgYgFwL69tkxH7gp5LBTcAOxfH7GoRudNKKMDM1qB2rVnd1MCvmAeD99wCoHsg80sQNHbTFuuHJoSUDu3jl6+1Winf1xpY7vbj80Lq3njbIrVkry2QzAl6/h43Qljjt8NJgUzN6iS5j7TkA3b6TMgWf4d7jyfHfuupEPrx+TtbuH0tDEQI6dJ/f3ced0g3V5pzDncVs5b5AhQKlAlXBlr6skSQ5t0aVLX97X3MthEebU+JsMtDaopTZSWcusEjBr26SWM5cLpQ5co0CJ9lhyMymYNY51EaA1FDo8P1DLw6x1rIsAvWahsfNKQd0i2FLtLtm3NRkLtU9Y6nxS7WkJaqm21urbGmyFtU5c4jySUGsGW7J9tfu29HnC2g2QPr5ke7SBLd2eNfu21PGzlu2mJLnUI1Gc9NLTWkt80m8qbX0r+UYRBVqiWGkXKLmeWgrwklcFTf1bwvGLAJ1bcOlLWa2bBHMBrxVrNPRz6TYUB1qTvD6iwdOuyU3XdZ0nqD2B7W377+WDk43L3Xb9QFsF2/M+dtcPmrEGNv+QwZOTTIANyAA9CYZ2uIF4z6TQ48SwxUkkEO+fEOLQM0GqBTgAEzlWA20p5MArHDmIHaj1uNF1PKwRGVOIkY5Qa+6MQyPbDo1Lo5bdGYdG9h0al0atuvNehwZq1BrMk5EDqFFLMJOhkY8MjUujFt052aGBGrUAc1bkAGqkHebsDA3USDPMsyaFQI20wtx1g+2juWK7KdIC8myHxq2RVpgXAw3USBPMiyMHEQRpAbkI0ICN1r66F40LgI1qx9Rq+Re4gbjGeVad0AE58Errf0tPevV3FDu0AAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#1D9E75">
+<link rel="manifest" href="data:application/json;charset=utf-8,{\"name\": \"Bernedoodle Training\", \"short_name\": \"Pup Trainer\", \"start_url\": \".\", \"display\": \"standalone\", \"background_color\": \"#1D9E75\", \"theme_color\": \"#1D9E75\", \"icons\": [{\"src\": \"data:image/png;base64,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\", \"sizes\": \"192x192\", \"type\": \"image/png\"}, {\"src\": \"data:image/png;base64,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\", \"sizes\": \"512x512\", \"type\": \"image/png\"}]}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+:root{
+  --bg:#F7F7F5;--card:#FFFFFF;
+  --t1:#111827;--t2:#6B7280;--t3:#9CA3AF;
+  --br:#E5E7EB;--br2:#D1D5DB;
+  --gr:#1D9E75;--grl:#E1F5EE;--grd:#0F6E56;
+  --am:#EF9F27;--aml:#FAEEDA;--amd:#854F0B;--amdd:#633806;
+  --rl:#FAECE7;--rd:#993C1D;
+  --bl:#E6F1FB;--bd:#185FA5;
+  --pl:#EEEDFE;--pd:#534AB7;--pdd:#26215C;
+  --tl:#EAF3DE;--td:#3B6D11;
+  --cel-l:#9FE1CB;--cel-d:#085041;
+  --grd-l:#CECBF6;--grd-d:#26215C;
+  --rad:12px;--rad-s:8px;--rad-xs:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg)}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--t1);font-size:14px;line-height:1.5;max-width:480px;margin:0 auto;padding-bottom:env(safe-area-inset-bottom)}
+/* Layout */
+.app{min-height:100vh;padding-bottom:80px}
+/* Header */
+.hdr{padding:1rem 1rem .5rem;background:var(--bg);position:sticky;top:0;z-index:10;border-bottom:.5px solid var(--br)}
+.hdr-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px}
+.pup-name{font-size:18px;font-weight:600;color:var(--t1)}
+.day-badge{background:var(--grl);color:var(--grd);font-size:11px;padding:3px 10px;border-radius:var(--rad-xs);font-weight:600;letter-spacing:.01em}
+.hsub{font-size:12px;color:var(--t2);margin-bottom:4px}
+.obar-w{display:flex;align-items:center;gap:8px;margin:3px 0 0}
+.obar{flex:1;height:3px;background:var(--br);border-radius:2px;overflow:hidden}
+.ofil{height:100%;background:var(--gr);border-radius:2px;transition:width .4s ease}
+.otx{font-size:10px;color:var(--t3);flex-shrink:0;white-space:nowrap}
+/* Week selector */
+.wsel{display:flex;gap:5px;overflow-x:auto;padding:.6rem 1rem;scrollbar-width:none;background:var(--bg)}
+.wsel::-webkit-scrollbar{display:none}
+.wp{flex-shrink:0;padding:5px 10px;border-radius:var(--rad-xs);font-size:11px;font-weight:500;border:.5px solid var(--br);cursor:pointer;color:var(--t2);background:var(--card);transition:all .15s;user-select:none}
+.wp.cur{background:var(--gr);color:#fff;border-color:var(--gr)}
+.wp.haschk{border-color:var(--am);color:var(--amd)}
+.wp.cur.haschk{background:var(--gr);color:#fff;border-color:var(--gr)}
+.wp.hascel{border-color:var(--gr)}
+.wp.hasgrd{border-color:var(--pd)}
+/* Today progress */
+.pb{padding:0 1rem .5rem}
+.pbl{display:flex;justify-content:space-between;font-size:11px;color:var(--t2);margin-bottom:4px}
+.pbr{height:4px;background:var(--br);border-radius:2px;overflow:hidden}
+.pf{height:100%;background:var(--gr);border-radius:2px;transition:width .3s ease}
+/* Tabs */
+.tabs{display:flex;border-bottom:.5px solid var(--br);background:var(--card);position:sticky;top:88px;z-index:9}
+.tab{flex:1;padding:10px 0;text-align:center;font-size:13px;font-weight:500;color:var(--t2);cursor:pointer;border-bottom:2px solid transparent;transition:all .15s;user-select:none}
+.tab.cur{color:var(--gr);border-bottom-color:var(--gr)}
+/* Content */
+.con{padding:1rem}
+/* Milestone card */
+.msc{border-radius:var(--rad);padding:14px;margin-bottom:12px;border:.5px solid transparent}
+.msc.chk{background:var(--aml);border-color:#F0D090}
+.msc.cel{background:var(--grl);border-color:#A8DFD0}
+.msc.grd{background:var(--pl);border-color:#C8C4F4}
+.mst{font-size:14px;font-weight:600;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.chk .mst{color:var(--amdd)}.cel .mst{color:var(--cel-d)}.grd .mst{color:var(--grd-d)}
+.mscr{font-size:12px;line-height:1.9}
+.chk .mscr{color:var(--amd)}.cel .mscr{color:var(--grd)}.grd .mscr{color:var(--pd)}
+/* Session cards */
+.sess{background:var(--card);border:.5px solid var(--br);border-radius:var(--rad);margin-bottom:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:11px 13px;cursor:pointer;user-select:none}
+.sl{display:flex;align-items:center;gap:10px}
+.si{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.sm .si{background:var(--aml);color:var(--amd)}
+.smd .si{background:var(--grl);color:var(--grd)}
+.se .si{background:var(--pl);color:var(--pd)}
+.schk .si{background:#FAC775;color:var(--amdd)}
+.scel .si{background:var(--cel-l);color:var(--cel-d)}
+.sgrd .si{background:var(--grd-l);color:var(--grd-d)}
+.stl{font-size:13px;font-weight:600;color:var(--t1)}
+.sti{font-size:11px;color:var(--t2);margin-top:1px}
+.sr2{display:flex;align-items:center;gap:7px}
+.sc{font-size:11px;color:var(--t2)}
+.ch{font-size:15px;color:var(--t3);transition:transform .2s}
+.ch.op{transform:rotate(180deg)}
+/* Exercises */
+.exl{border-top:.5px solid var(--br)}
+.ex{padding:11px 13px;border-bottom:.5px solid var(--br);display:flex;gap:10px;align-items:flex-start}
+.ex:last-child{border-bottom:none}
+.eck{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--br2);flex-shrink:0;cursor:pointer;display:flex;align-items:center;justify-content:center;margin-top:1px;transition:all .15s;user-select:none}
+.eck.dn{background:var(--gr);border-color:var(--gr);color:#fff}
+.eb{flex:1;min-width:0}
+.et{font-size:13px;font-weight:600;color:var(--t1);margin-bottom:3px;line-height:1.3}
+.et.dn{color:var(--t3);text-decoration:line-through;font-weight:400}
+.ed{font-size:12px;color:var(--t2);line-height:1.55;margin-bottom:7px}
+.ef{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.edu{font-size:11px;color:var(--t3);display:flex;align-items:center;gap:3px}
+.evid{font-size:11px;color:var(--gr);text-decoration:none;display:flex;align-items:center;gap:3px;font-weight:500}
+.evid:active{opacity:.7}
+.esrc{font-size:10px;color:var(--grd)}
+.ftag{font-size:10px;padding:2px 7px;border-radius:20px;font-weight:600;letter-spacing:.01em}
+.tr{background:var(--bl);color:var(--bd)}
+.tn{background:var(--rl);color:var(--rd)}
+.tj{background:var(--aml);color:var(--amd)}
+.tp{background:var(--tl);color:var(--td)}
+.td2{background:var(--pl);color:var(--pd)}
+.tv{background:#FAC775;color:var(--amdd)}
+/* Week grid */
+.wgr{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:1rem}
+.wd{aspect-ratio:1;border-radius:var(--rad-s);display:flex;flex-direction:column;align-items:center;justify-content:center;border:.5px solid var(--br);cursor:pointer;background:var(--card);transition:all .15s;user-select:none}
+.wd:active{opacity:.7}
+.wd.sel{border-color:var(--gr);background:var(--grl)}
+.wd.sel .wdn,.wd.sel .wdl{color:var(--grd)}
+.wd.done-d{background:#F0FDF4;border-color:#86EFAC}
+.wd.chkd{border-color:var(--am)}
+.wd.celd{border-color:var(--gr)}
+.wd.grdd{border-color:var(--pd)}
+.wdn{font-size:12px;font-weight:600;color:var(--t1)}
+.wdl{font-size:9px;color:var(--t2);margin-top:1px}
+/* Section labels */
+.slbl{font-size:10px;font-weight:600;color:var(--t3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px}
+/* Focus cards */
+.foc{background:var(--card);border:.5px solid var(--br);border-radius:var(--rad);padding:12px 14px;margin-bottom:9px}
+.fot{font-size:13px;font-weight:600;color:var(--t1);margin-bottom:5px;display:flex;align-items:center;gap:8px}
+.fos{font-size:12px;color:var(--t2);line-height:1.7}
+/* Graduation box */
+.grad-box{background:var(--pl);border-radius:var(--rad);padding:13px;margin-bottom:12px;border:.5px solid #C8C4F4}
+.grad-box-t{font-size:13px;font-weight:600;color:var(--grd-d);margin-bottom:7px;display:flex;align-items:center;gap:7px}
+.grad-box-c{font-size:12px;color:var(--pd);line-height:1.9}
+/* Tips */
+.tc{background:var(--card);border:.5px solid var(--br);border-radius:var(--rad);overflow:hidden;margin-bottom:10px}
+.th3{padding:11px 13px;display:flex;align-items:center;gap:10px}
+.ti3{width:34px;height:34px;border-radius:var(--rad-s);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.ttl{font-size:13px;font-weight:600;color:var(--t1);flex:1}
+.tb3{padding:12px 13px 13px;border-top:.5px solid var(--br)}
+.trule{display:flex;gap:7px;margin-bottom:7px;font-size:12px;color:var(--t2);line-height:1.55}
+.trule:last-of-type{margin-bottom:0}
+.trn{font-weight:600;color:var(--t1);flex-shrink:0}
+.tvid{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--gr);text-decoration:none;margin-top:10px;font-weight:500}
+.tvid:active{opacity:.7}
+/* Treat card */
+.trc{background:var(--aml);border-radius:var(--rad);padding:13px;margin-bottom:12px;border:.5px solid #F0D090}
+.trt{font-size:12px;font-weight:600;color:var(--amdd);margin-bottom:5px;display:flex;align-items:center;gap:6px}
+.trd{font-size:12px;color:var(--amd);line-height:1.6}
+/* Source info */
+.src-info{background:var(--grl);border-radius:var(--rad);padding:12px 13px;margin-bottom:12px;font-size:12px;color:var(--grd);line-height:1.6;border:.5px solid #A8DFD0}
+/* Save indicator */
+.save-bar{display:flex;align-items:center;justify-content:space-between;padding:.5rem 1rem;background:var(--bg);border-top:.5px solid var(--br);position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;z-index:20}
+.save-txt{font-size:11px;color:var(--t3)}
+.reset-btn{font-size:11px;color:var(--rd);background:none;border:none;cursor:pointer;padding:4px 8px;border-radius:var(--rad-xs);font-family:inherit}
+.reset-btn:active{background:var(--rl)}
+/* Utility */
+.icon-wrap{width:26px;height:26px;border-radius:var(--rad-xs);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hdr">
+    <div class="hdr-top">
+      <span class="pup-name">Your Bernedoodle</span>
+      <span class="day-badge" id="db">Wk 1 · Day 1</span>
+    </div>
+    <div class="hsub" id="hs">Week 1 · Foundations</div>
+    <div class="obar-w">
+      <div class="obar"><div class="ofil" id="of" style="width:0%"></div></div>
+      <span class="otx" id="ot">Day 1 of 84</span>
+    </div>
+  </div>
+
+  <div class="wsel" id="wsel"></div>
+
+  <div class="pb">
+    <div class="pbl"><span>Today's progress</span><span id="pt">0 / 0 exercises</span></div>
+    <div class="pbr"><div class="pf" id="pf" style="width:0%"></div></div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab cur" id="tt" onclick="stab('t')">Today</div>
+    <div class="tab" id="tw" onclick="stab('w')">Week</div>
+    <div class="tab" id="tk" onclick="stab('k')">Tips</div>
+  </div>
+
+  <div class="con" id="ct"></div>
+  <div class="con" id="cw" style="display:none"></div>
+  <div class="con" id="ck" style="display:none"></div>
+</div>
+
+<div class="save-bar">
+  <span class="save-txt" id="save-txt">Progress saves automatically</span>
+  <button class="reset-btn" onclick="confirmReset()">Reset all progress</button>
+</div>
+
+<script>
+// ─── VIDEO LIBRARY ────────────────────────────────────────
+// Sources: Kikopup (Emily Larlham) and McCann Dogs only — no product-heavy channels
+const V={
+  nm:{u:'https://www.youtube.com/watch?v=fVS7poe6Nb0',s:'McCann Dogs'},
+  pt:{u:'https://www.youtube.com/watch?v=e5xoq6tbwCM',s:'McCann Dogs'},
+  jz:{u:'https://www.youtube.com/watch?v=7P1DgDED23o',s:'McCann Dogs'},
+  jm:{u:'https://www.youtube.com/watch?v=bY-jOdWIQq8',s:'McCann Dogs'},
+  by:{u:'https://www.youtube.com/watch?v=3dMKR5i9iNQ',s:'Kikopup'},
+  bc:{u:'https://www.youtube.com/watch?v=eb9qNHCSbMI',s:'McCann Dogs'},
+  sl:{u:'https://www.youtube.com/watch?v=3gaGsebCRhs',s:'McCann Dogs'},
+  sw:{u:'https://www.youtube.com/watch?v=jWMLtx4cmuI',s:'McCann Dogs'},
+  rb:{u:'https://www.youtube.com/watch?v=VuyjjkSPRfU',s:'Kikopup'},
+  rf:{u:'https://www.youtube.com/watch?v=xHdiXy2hPCY',s:'McCann Dogs'},
+  rg:{u:'https://www.youtube.com/watch?v=BRxViDut1RM',s:'RL Dog Training'},
+  rl:{u:'https://www.youtube.com/watch?v=9xgQg-LG0f4',s:'Dog Training'},
+  rh:{u:'https://www.youtube.com/watch?v=K6-ppghicLo',s:'DogBoy\'s'},
+  rd:{u:'https://www.youtube.com/watch?v=tV5qsH5tjYA',s:'Kikopup'},
+  ro:{u:'https://www.youtube.com/watch?v=rjd99MlmqqI',s:'Kikopup'},
+  bz:{u:'https://www.youtube.com/watch?v=TuDt_Z2rEdc',s:'Bernedoodle Demo'},
+  bs:{u:'https://www.youtube.com/shorts/Sj0P1jWW1hM',s:'McCann Dogs'},
+  li:{u:'https://www.youtube.com/watch?v=tDYzRgf3sOI',s:'McCann Dogs'},
+  db:{u:'https://www.youtube.com/watch?v=ckVbR4-WI_w',s:'Dog Training'},
+  ds:{u:'https://www.youtube.com/shorts/BUdJNm5Pe8U',s:'Shorts'},
+  pm:{u:'https://www.youtube.com/watch?v=yOUTrFOi7TI',s:'Hamilton Dogs'},
+  st:{u:'https://www.youtube.com/watch?v=ST1mdOtZGWE',s:'McCann Dogs'},
+};
+
+// ─── HELPERS ─────────────────────────────────────────────
+function x(i,ti,tg,tl,de,du,vk){return{id:i,title:ti,tag:tg,tl,desc:de,dur:du,v:vk?V[vk]:null}}
+const TC={recall:'tr',nipping:'tn',jumping:'tj',potty:'tp',door:'td2',review:'tv'};
+
+// ─── 12-WEEK DATA ─────────────────────────────────────────
+const WKS=[
+{wk:1,theme:'Foundations',msType:null,days:[
+{d:1,th:'Meet & Reward Discovery',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:10 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-1-m1','Treat discovery test','potty','reward','Put 5 treats on floor — note which pup goes to first. That is your high-value reward.','3 min',null),
+x('1-1-m2','Name recognition intro','recall','recall','Say name once, "yes!" + treat on eye contact. One call only, 8 reps.','4 min','nm'),
+x('1-1-m3','First potty outing','potty','potty','Outside immediately after waking; celebrate within 3 sec of pup going.','5 min','pt')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-1-d1','Name recall — new room','recall','recall','Different room, one call, reward eye contact, add 1–2 ft each rep.','3 min','nm'),
+x('1-1-d2','Four-on-floor intro','jumping','jumping','Turn back when pup jumps; reward instantly when all four paws hit the floor.','4 min','jz')]},
+{id:'e',t:'Evening',ti:'6:00–6:12 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-1-e1','Bite inhibition — yelp','nipping','nipping','Yelp "ouch!" + freeze when teeth touch skin; remove attention 10–20 sec.','5 min','by'),
+x('1-1-e2','Sit — lure only','recall','impulse','Lure treat over head; reward when bottom hits floor. No verbal cue yet.','4 min','sl'),
+x('1-1-e3','Potty wind-down','potty','potty','Pre-bed potty outing, same cue each time, low energy to signal sleep.','5 min','pt')]}]},
+{d:2,th:'Recall Foundations',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:08 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-2-m1','Name + come at distance','recall','recall','Call from across the room; jackpot arrival with 3–4 treats in a row.','4 min','rb'),
+x('1-2-m2','Four-on-floor with partner','jumping','jumping','Partner practices greetings — reward four paws on floor every single time.','4 min','jz')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-2-d1','Bite redirect — toy','nipping','nipping','Teeth go for skin → animate toy immediately. Skin = stop; toy = game.','5 min','bc'),
+x('1-2-d2','Sit — add verbal cue','recall','impulse','Say "sit" as bottom touches floor (not before); fade lure to other hand.','4 min','sw')]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-2-e1','Partner ping-pong recall','recall','recall','Partners 5 ft apart; take turns calling; jackpot every arrival, 6–8 reps.','5 min','rg'),
+x('1-2-e2','Potty cue alignment','potty','potty','Both partners pick one word tonight; write it on the door. No exceptions.','3 min',null)]}]},
+{d:3,th:'"Come" Command',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:10 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-3-m1','Come on long line','recall','recall','10-ft lead, wander, call once, guide gently, jackpot every arrival.','5 min','rl'),
+x('1-3-m2','Leave it — impulse control','nipping','nipping','Treat in closed fist; reward when pup backs off. Builds impulse control.','4 min','li')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-3-d1','Doorbell desensitize','door','door','Ring once, immediately toss treat. Repeat 5 times — bell should mean treat rains.','4 min','db'),
+x('1-3-d2','Guest role-play — jumping','jumping','jumping','Partner enters as visitor; four paws required before any greeting.','5 min','jm')]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-3-e1','Outdoor recall','recall','recall','Call from 5 ft outside; use best treat — outdoors is harder than indoors.','5 min','ro'),
+x('1-3-e2','Bite: add time-out','nipping','nipping','Teeth on skin → leave room 20 sec; combine with yelp + redirect.','5 min','by')]}]},
+{d:4,th:'Potty Bell Intro',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:10 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-4-m1','Introduce potty bell','potty','potty','Guide nose/paw to ring bell before every outing — every single one from now on.','5 min','bz'),
+x('1-4-m2','Sit before greeting','jumping','jumping','Require sit before any greeting or food bowl; stand up if they break it.','4 min','jm')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-4-d1','Door station — place mat','door','door','After doorbell + treat drop, lure pup to specific mat. Treat for staying.','5 min','pm'),
+x('1-4-d2','Come with distractions','recall','recall','Recall while TV is on; use best treat when environment competes.','4 min','rd')]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-4-e1','Structured play — no biting','nipping','nipping','Tug in hand whole session; skin = 15-sec pause; tug = game continues.','5 min','bc'),
+x('1-4-e2','Long line recall at 15 ft','recall','recall','Extend to 15 ft; never correct a slow arrival — only celebrate.','5 min','rl')]}]},
+{d:5,th:'Consistency Check',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:08 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-5-m1','Hide and seek recall','recall','recall','Partner hides; other calls name; massive jackpot when pup finds them.','5 min','rh'),
+x('1-5-m2','Bell consistency audit','potty','potty','Has every outing used the bell? Count any missed — discuss with partner.','3 min',null)]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-5-d1','Doorbell drill x8','door','door','8 rings with pauses; each ring = treat tossed to mat.','4 min','ds'),
+x('1-5-d2','Front door simulation','jumping','jumping','Partner exits, rings bell, enters as visitor; four paws first every time.','5 min','jm')]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-5-e1','Full skills review','recall','review','Name recall, sit, four-on-floor, bell touch back-to-back. End on a win.','7 min',null)]}]},
+{d:6,th:'Build Distance',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:10 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-6-m1','Outdoor recall challenge','recall','recall','Yard with real distractions; one call only; use absolute best treat.','5 min','rf'),
+x('1-6-m2','Down — lure intro','jumping','jumping','Lower treat to floor between paws; elbows touch = yes + treat.','5 min','sl')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-6-d1','Structured nipping game','nipping','nipping','30 sec tug → 10 sec petting; nip during petting = game ends.','5 min','bc'),
+x('1-6-d2','Watch for independent bell','potty','potty','If pup nudges bell unprompted — go outside instantly and jackpot.','4 min','bs')]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-6-e1','Real guest practice','door','door','Neighbor comes to door; guide pup to four paws before any greeting.','10 min','jm')]}]},
+{d:7,th:'Week 1 Wrap-Up',ms:null,sessions:[
+{id:'m',t:'Morning',ti:'7:00–7:08 AM',cls:'sm',icon:'ti-sun',ex:[
+x('1-7-m1','Full recall checkpoint','recall','recall','Full distance recall — compare response time and rate to Day 1.','5 min','rf'),
+x('1-7-m2','Bell milestone check','potty','potty','Any independent bell rings this week? Even once is a breakthrough.','3 min','bz')]},
+{id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:[
+x('1-7-d1','Jumping household debrief','jumping','jumping','How consistent has everyone been? One inconsistent person resets all progress.','4 min','jz'),
+x('1-7-d2','Nipping update','nipping','nipping','Is pressure lighter than Day 1? Confirm everyone uses same protocol.','4 min',null)]},
+{id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:[
+x('1-7-e1','Week 1 celebration','recall','review','10 minutes of only what pup loves and does well. End Week 1 high.','10 min',null)]}]}
+]},
+
+// Weeks 2–12: early template (days 1-3), late template (days 4-6), milestone (day 7)
+{wk:2,theme:'Bite Pressure & Recall Confidence',msType:'check',msTitle:'Week 2 Progress Check',
+msCrit:['Comes from 15 ft on first call, 3 for 3?','Bite pressure noticeably lighter than Day 1?','Bell used before every outing this week?','Turning back stops jumping consistently at home?','Sit-stay holding 3–5 seconds without breaking?'],
+early:{
+m:[x('2-em1','Long line recall — 15 ft','recall','recall','15 ft, one call, guide with line if needed, jackpot every arrival.','5 min','rl'),x('2-em2','Bite pressure check','nipping','nipping','Is force lighter than Week 1? Continue yelp + redirect consistently.','5 min','bc')],
+d:[x('2-ed1','Four-on-floor — all family','jumping','jumping','Every household member practices today. Same protocol, no exceptions.','5 min','jz'),x('2-ed2','Sit — fade lure fully','recall','impulse','Hand signal only; reward from the other hand.','4 min','sw')],
+e:[x('2-ee1','Bell ritual — zero misses','potty','potty','Track every outing; goal is zero missed bell rings today.','5 min','bz'),x('2-ee2','Down — add verbal cue','jumping','jumping','Say "down" as elbows touch; 8 reps with lure, reward each.','5 min','sl')]},
+late:{
+m:[x('2-lm1','Sit-stay — 5 seconds','recall','impulse','Sit, stay, 5 seconds, one step back, return and reward.','5 min','st'),x('2-lm2','Recall — mild distraction','recall','recall','Call while pup sniffs something interesting; jackpot that recall.','5 min','rd')],
+d:[x('2-ld1','Doorbell + mat together','door','door','Ring, toss treat to mat, reward for landing on mat.','5 min','db'),x('2-ld2','Bite time-out consistent','nipping','nipping','Third bite = leave room 20 sec. Every session, every person.','5 min','by')],
+e:[x('2-le1','Guest visitor practice','jumping','jumping','Neighbor visits; four-paws greeting with a real unfamiliar person.','7 min','jm'),x('2-le2','Partner recall game','recall','recall','Partners 15 ft apart; bounce pup back and forth, jackpot each arrival.','5 min','rg')]}},
+
+{wk:3,theme:'Stay & Door Foundations',msType:'check',msTitle:'Week 3 Progress Check',
+msCrit:['Sit-stay holding 7+ seconds without breaking?','Down responding to verbal cue alone?','Doorbell → mat at least half the time without luring?','Recall reliable in backyard at 20 ft+?','Bite: skin contact rare or zero in last 3 days?'],
+early:{
+m:[x('3-em1','Sit-stay — 7 seconds','recall','impulse','7 sec, 2 steps away, return and reward. Shorten if pup breaks.','5 min','st'),x('3-em2','Down — verbal cue only','jumping','jumping','Say "down" before luring; begin fading lure across sessions.','5 min','sl')],
+d:[x('3-ed1','Doorbell + mat 15 sec hold','door','door','Ring bell, pup to mat, hold 15 sec before treat. Lure if needed.','5 min','pm'),x('3-ed2','Recall yard — 20 ft','recall','recall','20 ft, one call, run backward, jackpot the arrival.','5 min','rl')],
+e:[x('3-ee1','Leave it — floor level','nipping','nipping','Treat on floor, covered; reward when pup backs off voluntarily.','5 min','li'),x('3-ee2','Bell — zero missed outings','potty','potty','Every outing uses bell tonight. Zero exceptions.','5 min','bz')]},
+late:{
+m:[x('3-lm1','Recall — food distraction','recall','recall','Place kibble on floor, let pup notice, then call. Jackpot heavily.','5 min','rd'),x('3-lm2','Stay — step out of sight','recall','impulse','Walk just out of pup\'s sight for 2 sec; return and reward.','5 min','st')],
+d:[x('3-ld1','Guest arrival full run','door','door','Bell → mat → hold → guest enters → sit → calm greeting.','10 min','jm'),x('3-ld2','Down-stay — 8 seconds','jumping','jumping','Down, stay, 8 sec, return calmly, reward. Build slowly.','5 min','st')],
+e:[x('3-le1','Outdoor recall 20 ft','recall','recall','Backyard, 20 ft, one call; use best treat outdoors.','5 min','ro'),x('3-le2','Structured tug — bite rules','nipping','nipping','30 sec tug, 15 sec calm, repeat. End with zero skin contacts.','7 min','bc')]}},
+
+{wk:4,theme:'Month 1 — Home Reliability',msType:'celebrate',msTitle:'Month 1 Milestone — 4 Weeks Done!',
+msCrit:['Recall: reliable in every room at home on first call ✓','Potty bell: ringing independently at least 50% of outings ✓','Biting: skin contact rare; pressure much lighter than Week 1 ✓','Jumping: four-paws greeting works consistently at home ✓','Door: going to mat at least half the time without luring ✓'],
+early:{
+m:[x('4-em1','Sit-stay — 10 seconds','recall','impulse','10 sec, 3 steps away; return, pause, reward. Increase slowly.','5 min','st'),x('4-em2','Recall 25 ft — yard','recall','recall','25 ft, one call, run backward, massive jackpot.','5 min','rl')],
+d:[x('4-ed1','Sit → down → sit sequence','recall','impulse','Rapid sequence: sit, down, sit — 5 reps. Tests verbal reliability.','5 min','sw'),x('4-ed2','Mat hold — 20 seconds','door','door','Ring bell, mat, hold 20 full seconds before treat or release.','5 min','pm')],
+e:[x('4-ee1','Jumping — unfamiliar visitor','jumping','jumping','Someone pup has not met; focused on four-paws greeting only.','8 min','jm'),x('4-ee2','Bell night check','potty','potty','Late evening: watch for any unprompted bell nudge before last outing.','5 min','bz')]},
+late:{
+m:[x('4-lm1','Outdoor long line 25 ft','recall','recall','25 ft in yard; one call; shorten before retrying on failure.','5 min','rl'),x('4-lm2','Stay — person walks by','recall','impulse','Sit-stay while partner walks past pup. Adds moving distraction.','5 min','st')],
+d:[x('4-ld1','Down — 3 new locations','jumping','jumping','Ask for down in kitchen, hallway, yard. Must work anywhere now.','5 min','sl'),x('4-ld2','Guest arrival — 3 guests','jumping','jumping','Three consecutive arrivals with full doorbell → mat → sit → greeting.','10 min','jm')],
+e:[x('4-le1','Bell 100% consistency','potty','potty','Every outing today uses bell. Track missed ones — goal is zero.','5 min','bz'),x('4-le2','Month 1 partner debrief','recall','review','Discuss: which of the 5 behaviors is strongest? Which needs most work?','5 min',null)]}},
+
+{wk:5,theme:'Distraction Training',msType:'check',msTitle:'Week 5 Progress Check',
+msCrit:['Recall with one distraction present on first call?','Sit-stay holding 15 seconds without breaking?','Doorbell → mat without being lured, 7 out of 10 times?','Jumping: four-paws works with unfamiliar visitors?','Bite: zero skin contacts in last 5 days?'],
+early:{
+m:[x('5-em1','Recall — stranger present','recall','recall','Unfamiliar person stands nearby while you call; pup must choose you.','5 min','rd'),x('5-em2','Stay — near toys','recall','impulse','Sit-stay next to pup\'s favorite toy on the floor.','5 min','st')],
+d:[x('5-ed1','Jumping — excited visitor','jumping','jumping','Visitor arrives enthusiastically; pup must still show four paws.','7 min','jm'),x('5-ed2','Bite — new person handles','nipping','nipping','Unfamiliar person does brief play; do bite rules hold with strangers?','5 min','bc')],
+e:[x('5-ee1','Doorbell — real visitor','door','door','Actual visitor; mat protocol with no prior setup from you.','8 min','db'),x('5-ee2','Recall — food on floor','recall','recall','Food on floor; call pup away from it. Jackpot with higher-value treat.','5 min','rd')]},
+late:{
+m:[x('5-lm1','Outdoor sit-stay','recall','impulse','Sit-stay in backyard at 15 seconds; outdoor distractions are harder.','5 min','st'),x('5-lm2','Recall — mid-play','recall','recall','Call while pup is happily playing. Jackpot must beat the game.','5 min','rf')],
+d:[x('5-ld1','Doorbell — 10 rings','door','door','Ten rings; track how many times pup goes to mat without luring.','7 min','ds'),x('5-ld2','Down-stay — 15 seconds','jumping','jumping','Down, stay, 15 sec with movement nearby. Hold before releasing.','5 min','st')],
+e:[x('5-le1','Bell — new environment','potty','potty','Try bell on a second door if available; generalization is the goal.','5 min','bz'),x('5-le2','Long line recall — park','recall','recall','On long line in a park; more distractions than backyard.','7 min','rl')]}},
+
+{wk:6,theme:'Duration & Independence',msType:'celebrate',msTitle:'Week 6 Milestone — Halfway There!',
+msCrit:['Recall: responding off long line in fenced yard on first call ✓','Stay: sit-stay 20 seconds, down-stay 20 seconds solid ✓','Bell: self-initiated 80%+ of outings this week ✓','Biting: zero skin contact for at least 14 consecutive days ✓','Door: going to mat without gesture for most doorbell rings ✓'],
+early:{
+m:[x('6-em1','Sit-stay — 20 seconds','recall','impulse','20 sec, 5 steps away; return, pause 2 sec, release.','5 min','st'),x('6-em2','Recall off long line','recall','recall','Drop line in fenced yard; recall with line dragging but not held.','5 min','rf')],
+d:[x('6-ed1','Bell — 80% self-init target','potty','potty','Only prompt bell when pup has clearly forgotten. Let them try first.','5 min','bz'),x('6-ed2','Doorbell — no guidance','door','door','Ring bell; stand still with no gestures. Does pup go to mat alone?','5 min','db')],
+e:[x('6-ee1','Down-stay — 20 seconds','jumping','jumping','Down, stay, 20 sec with you moving around the room.','5 min','st'),x('6-ee2','Bite — 14-day target','nipping','nipping','Zero skin contacts for 14 days is the target. How close are you?','4 min',null)]},
+late:{
+m:[x('6-lm1','Stay — out of sight 5 sec','recall','impulse','Walk around a corner so pup can\'t see you; return and reward.','5 min','st'),x('6-lm2','Recall — two people calling','recall','recall','Unfamiliar person calls pup\'s name; pup must always return to you.','5 min','rd')],
+d:[x('6-ld1','Mat hold — visitor walks in','door','door','Mat hold while visitor physically walks past pup into room. 30 sec.','5 min','pm'),x('6-ld2','Greeting — sit or down','jumping','jumping','Alternate greetings: some require sit, others require down.','5 min','jm')],
+e:[x('6-le1','Bell — wait them out','potty','potty','Evening outings: wait silently for pup to ring bell before opening door.','7 min','bs'),x('6-le2','Week 6 partner debrief','recall','review','Which graduation criteria are within reach? Which need 2 more weeks?','5 min',null)]}},
+
+{wk:7,theme:'Stranger Proofing',msType:'check',msTitle:'Week 7 Progress Check',
+msCrit:['Recall: responds when unfamiliar person calls the name?','Jumping: four-paws holds with new visitors without coaching?','Door: mat protocol automatic with unfamiliar visitors?','Bite: behavior holds with all people including strangers?','Stay: 20+ seconds in environments with real distractions?'],
+early:{
+m:[x('7-em1','Recall — stranger calls','recall','recall','Unfamiliar person calls pup\'s name; pup must come to you, not them.','5 min','rd'),x('7-em2','Sit with strangers present','jumping','jumping','Practice sit with an unfamiliar person standing nearby watching.','5 min','sw')],
+d:[x('7-ed1','Jumping — 3 new people','jumping','jumping','Three people pup has not met greet back-to-back; four-paws required all three.','8 min','jm'),x('7-ed2','Stay — stranger walks past','recall','impulse','Sit-stay while an unfamiliar person walks past pup.','5 min','st')],
+e:[x('7-ee1','Doorbell — delivery person','door','door','Real delivery person if possible; mat protocol without pre-warning pup.','8 min','db'),x('7-ee2','Recall — park long line','recall','recall','Park on long line; more distractions than backyard.','7 min','rl')]},
+late:{
+m:[x('7-lm1','Recall — bike or jogger','recall','recall','Call pup right as a cyclist or jogger passes nearby. Hardest moment.','5 min','rd'),x('7-lm2','Greeting children','jumping','jumping','Greet children; coach children on four-paws protocol too.','8 min','jz')],
+d:[x('7-ld1','Mat hold — 30 seconds','door','door','30-sec mat hold while unfamiliar visitor enters and sits down.','5 min','pm'),x('7-ld2','Down-stay — public spot','jumping','jumping','Down-stay on driveway or sidewalk; people walking past.','5 min','st')],
+e:[x('7-le1','Door — 3 strangers in a row','door','door','Three unfamiliar visitors back-to-back; mat protocol each time, no luring.','12 min','db'),x('7-le2','Bite — stranger confirmation','nipping','nipping','Confirm bite behavior holds with all unfamiliar adults too.','4 min',null)]}},
+
+{wk:8,theme:'Month 2 Milestone',msType:'celebrate',msTitle:'Month 2 Milestone — 8 Weeks Done!',
+msCrit:['Recall: reliable in home and backyard off long line on first call ✓','Jumping: eliminated with all known people, 7+ consecutive days ✓','Bell: self-initiated 90%+ of outings ✓','Door barking: mat without barking for most real visitors ✓','Biting: zero skin contact for 21+ consecutive days ✓'],
+early:{
+m:[x('8-em1','Recall — 3 locations','recall','recall','Three separate outdoor locations today; recall in each; 20–25 ft each.','8 min','rf'),x('8-em2','Outdoor sit-stay','recall','impulse','Sit-stay in a new outdoor location; 15 sec with real distractions.','5 min','st')],
+d:[x('8-ed1','Doorbell — no bark test','door','door','Ring 10 times; count silent mat goes vs barking first.','7 min','db'),x('8-ed2','Jumping — 0-corrections goal','jumping','jumping','Track all greetings today; goal is zero corrections needed.','5 min',null)],
+e:[x('8-ee1','Bell — 90% target','potty','potty','Track every outing: self-initiated vs prompted. Target 90%+.','5 min','bz'),x('8-ee2','Bite monthly check','nipping','nipping','Any skin contact since Week 6 milestone? If zero 14+ days, bite is graduating.','4 min',null)]},
+late:{
+m:[x('8-lm1','Off-leash recall — fenced','recall','recall','No long line; fenced yard; call from 30 ft. Pup has full freedom to choose.','5 min','rf'),x('8-lm2','Stay — out of sight 15 sec','recall','impulse','Fully out of pup\'s sight for 15 sec; return and reward the hold.','5 min','st')],
+d:[x('8-ld1','Door — 5 real visitors','door','door','Five visitors today; log each: silent + mat = pass. Barking = note it.','10 min','db'),x('8-ld2','Jumping — zero day','jumping','jumping','All greetings today; zero corrections. Track every interaction.','5 min','jm')],
+e:[x('8-le1','All behaviors outdoors','recall','review','Park or yard: recall, sit-stay, down-stay, four-on-floor. Grade each.','10 min',null),x('8-le2','Month 2 partner debrief','recall','review','Which graduation criteria are confirmed? Which need Weeks 9–12?','5 min',null)]}},
+
+{wk:9,theme:'Environmental Proofing',msType:'check',msTitle:'Week 9 Progress Check',
+msCrit:['Recall: reliable in 3+ outdoor locations including parks?','Door: mat protocol automatic, majority of visitors handled silently?','Stay: sit-stay 25+ seconds in public environments?','Jumping: zero corrections for 7+ consecutive days?','Bell: 95% self-initiated across all outings this week?'],
+early:{
+m:[x('9-em1','Recall — new park','recall','recall','New park, long line, 20 ft; shorter in new places, build up.','5 min','rl'),x('9-em2','Sit and down in public','jumping','jumping','Sit and down at a park; commands must work anywhere now.','5 min','sw')],
+d:[x('9-ed1','Stay — park distractions','recall','impulse','Sit-stay 20 sec at park with dogs, bikes, people in background.','5 min','st'),x('9-ed2','Door — automated response','door','door','Ring 10 times; count autonomous mat responses with zero guidance.','5 min','db')],
+e:[x('9-ee1','Recall near bikes or joggers','recall','recall','Long line; call pup as cyclist passes nearby. Chase instinct is high.','5 min','rd'),x('9-ee2','Bell — 95% target','potty','potty','Track every outing; prompt only as absolute last resort.','5 min','bz')]},
+late:{
+m:[x('9-lm1','Recall — off line fenced park','recall','recall','Fenced park area; no long line; 25 ft with strangers nearby.','5 min','rf'),x('9-lm2','Down-stay 30 sec — public','jumping','jumping','30-second down-stay at a public outdoor location.','5 min','st')],
+d:[x('9-ld1','Door — 5 strangers test','door','door','Five unfamiliar visitors; mat protocol; you give zero guidance.','10 min','pm'),x('9-ld2','Jumping on walks','jumping','jumping','Public greeting with strangers met on walk; four-paws in new context.','5 min','jz')],
+e:[x('9-le1','All behaviors — 3 spots','recall','review','Kitchen, yard, driveway: run all behaviors. Note what breaks in new places.','10 min',null),x('9-le2','Bite long-term log','nipping','nipping','Calculate exact days since last skin contact. 30+ days is graduation level.','4 min',null)]}},
+
+{wk:10,theme:'Multi-Location Training',msType:'check',msTitle:'Week 10 Progress Check',
+msCrit:['Recall: reliable in 5+ different locations including parks?','Door: 10 consecutive real visitors handled silently on mat?','Jumping: zero corrections for 14+ consecutive days?','Potty: 30 accident-free days AND 95%+ self-initiated bell?','Stay: 30 seconds in public with distractions?'],
+early:{
+m:[x('10-em1','Recall — 5 locations goal','recall','recall','Practice recall in 5 different locations today. Short session each.','10 min','rf'),x('10-em2','Stay — 30 sec public','recall','impulse','30-second sit-stay at a public outdoor spot.','5 min','st')],
+d:[x('10-ed1','Greeting strangers no coaching','jumping','jumping','Two people on a walk; you give zero guidance. Do they get four paws?','7 min','jz'),x('10-ed2','Door — push for 10 visitors','door','door','Recruit neighbors; maximize visitors to hit 10 consecutive today.','10 min','db')],
+e:[x('10-ee1','Bell — graduation confirm','potty','potty','30 days accident-free AND 95%+ self-initiated: confirmed? Log both numbers.','5 min','bz'),x('10-ee2','Recall — partner game outside','recall','recall','No long line; partner ping-pong in backyard; 20 ft each.','5 min','rg')]},
+late:{
+m:[x('10-lm1','Recall near off-leash dogs','recall','recall','Long line; calm dog nearby at distance; call pup away. Jackpot huge.','7 min','rl'),x('10-lm2','Down — busy public spot','jumping','jumping','Down on sidewalk while people walk past; hold 20 seconds.','5 min','sl')],
+d:[x('10-ld1','Stay — vet waiting room','recall','impulse','Down-stay in vet or pet store waiting area. Hardest real-world stay.','5 min','st'),x('10-ld2','All behaviors pet store','recall','review','On-leash: name check, sit, down, four-paws greeting inside a new place.','10 min',null)],
+e:[x('10-le1','Week 10 criteria review','recall','review','Go through all 5 graduation criteria: confirmed, on-track, or needs work.','7 min',null),x('10-le2','Celebration — 10 weeks','recall','review','2 weeks from graduation — celebrate with pup\'s favorite activity.','10 min',null)]}},
+
+{wk:11,theme:'Advanced Proofing',msType:null,msTitle:null,msCrit:null,
+early:{
+m:[x('11-em1','Recall — max distractions','recall','recall','Squirrels, dogs, people nearby; call on first and only cue. Jackpot huge.','5 min','rd'),x('11-em2','Stay — crowded area','recall','impulse','Down-stay at busy outdoor spot; 25 seconds minimum.','5 min','st')],
+d:[x('11-ed1','Door — 10-visitor streak','door','door','Schedule visitors; log each. Target: 10 consecutive silent mat responses.','8 min','db'),x('11-ed2','Jumping — public no coaching','jumping','jumping','Three public greetings; zero guidance from you. Track: correct or not?','7 min','jz')],
+e:[x('11-ee1','Bite — 21-day confirm','nipping','nipping','Exact date of last skin contact: must be 21+ days ago for graduation.','4 min',null),x('11-ee2','Bell — potty check','potty','potty','30 accident-free days confirmed? 95%+ self-initiated confirmed? Log both.','5 min','bz')]},
+late:{
+m:[x('11-lm1','Recall off-leash fenced','recall','recall','No leash; fenced yard; 35 ft. Pup has full freedom. Make yourself worth it.','5 min','rf'),x('11-lm2','All behaviors — no warm-up','recall','review','Cold run: sit, down, recall, four-on-floor — no practice first.','7 min',null)],
+d:[x('11-ld1','Jumping — 14-day audit','jumping','jumping','Review records: 14 consecutive days, all greetings, zero corrections confirmed?','5 min',null),x('11-ld2','Graduation practice run','recall','review','Run through all 5 graduation behaviors as if it is the real assessment.','12 min',null)],
+e:[x('11-le1','Door — final consecutive log','door','door','Current consecutive silent mat responses count: where are you?','5 min',null),x('11-le2','Pre-graduation celebration','recall','review','Tomorrow could be graduation. Celebrate the 11 weeks of consistent work.','15 min',null)]}},
+
+{wk:12,theme:'Graduation',msType:'grad',msTitle:'Graduation Assessment — Day 84',
+msCrit:['Recall: first-call response in 3 outdoor locations ✓','Potty: zero accidents 30 days + bell self-initiated 80%+ ✓','No biting: zero skin contact for 21 consecutive days ✓','No jumping: four-paws all greetings, 14 consecutive days ✓','Door: silent mat response for 10 consecutive real visitors ✓'],
+early:{
+m:[x('12-em1','Recall test — location 1','recall','recall','Fenced yard; off line; 30 ft; one call. Pass = first-call response. Record.','5 min','rf'),x('12-em2','Recall test — location 2','recall','recall','New outdoor spot; 25 ft; one call. Pass = first-call response. Record.','5 min','rf')],
+d:[x('12-ed1','Recall test — location 3','recall','recall','Third location with strangers nearby; 20 ft; one call. Record result.','5 min','rf'),x('12-ed2','Potty 30-day check','potty','potty','Confirm: date of last indoor accident, and bell self-initiation rate this week.','5 min','bz')],
+e:[x('12-ee1','Bite 21-day confirm','nipping','nipping','Exact days since last skin contact. Must be 21+ for graduation.','4 min',null),x('12-ee2','Jumping — 3 known + 3 strangers','jumping','jumping','Three household members then three strangers greet pup; no coaching. Log result.','8 min','jm')]},
+late:{
+m:[x('12-lm1','Door — 10 visitor final run','door','door','Schedule 5 morning, 5 afternoon. Silent mat = pass. Log every one.','10 min','db'),x('12-lm2','Final criteria checklist','recall','review','Written: all 5 graduation criteria — passed, on-track, or incomplete. Be honest.','7 min',null)],
+d:[x('12-ld1','All 5 behaviors final run','recall','review','Full run through all 5 graduation behaviors. Note confidence level for each.','12 min',null),x('12-ld2','Reflect: Week 1 vs today','recall','review','Pull out Week 1 notes. Compare to now. The transformation should astound you.','5 min',null)],
+e:[x('12-le1','Graduation eve','recall','review','Short calm session with pup\'s favorites. Rest well. Tomorrow is graduation day.','10 min',null),x('12-le2','Plan graduation day','recall','review','Who will witness? What order? Where will each test happen? Plan it out.','5 min',null)]}}
+];
+
+// ─── STATE ────────────────────────────────────────────────
+let cWk=0,cDay=0,done={},open={m:true};
+const LS_KEY='bernedoodle_v1';
+
+// ─── LOCALSTORAGE ─────────────────────────────────────────
+function saveProgress(){
+  try{
+    localStorage.setItem(LS_KEY,JSON.stringify({done,cWk,cDay,savedAt:Date.now()}));
+    const t=new Date();
+    document.getElementById('save-txt').textContent=
+      'Saved at '+t.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+  }catch(e){}
+}
+function loadProgress(){
+  try{
+    const raw=localStorage.getItem(LS_KEY);
+    if(!raw)return;
+    const d=JSON.parse(raw);
+    if(d.done)done=d.done;
+    if(typeof d.cWk==='number')cWk=d.cWk;
+    if(typeof d.cDay==='number')cDay=d.cDay;
+    if(d.savedAt){
+      const t=new Date(d.savedAt);
+      document.getElementById('save-txt').textContent=
+        'Last saved '+t.toLocaleDateString([],{month:'short',day:'numeric'})+
+        ' at '+t.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+    }
+  }catch(e){}
+}
+function confirmReset(){
+  if(confirm('Reset all progress? This cannot be undone.')){
+    done={};cWk=0;cDay=0;open={m:true};
+    try{localStorage.removeItem(LS_KEY)}catch(e){}
+    document.getElementById('save-txt').textContent='Progress cleared';
+    renderWkSel();updProg();renderToday();renderWeek();
+  }
+}
+
+// ─── DATA HELPERS ─────────────────────────────────────────
+function getDay(wi,di){
+  const wk=WKS[wi];
+  if(wi===0)return wk.days[di];
+  const D=di+1;
+  const ms=D===7&&wk.msType?{type:wk.msType,title:wk.msTitle,criteria:wk.msCrit}:null;
+  const src=di<3?wk.early:wk.late;
+  const th=D===7&&wk.msType?
+    (wk.msType==='check'?'Progress Check':wk.msType==='celebrate'?'Milestone Celebration':'Graduation Day'):
+    'Day '+D+' — '+wk.theme;
+  const sessions=[
+    {id:'m',t:'Morning',ti:'7:00–7:10 AM',cls:'sm',icon:'ti-sun',ex:src.m.map((e,i)=>({...e,id:`${wk.wk}-${D}-m${i}`}))},
+    {id:'d',t:'Midday',ti:'12:00–12:08 PM',cls:'smd',icon:'ti-sun-high',ex:src.d.map((e,i)=>({...e,id:`${wk.wk}-${D}-d${i}`}))},
+  ];
+  if(D===7&&wk.msType){
+    const mCls=wk.msType==='check'?'schk':wk.msType==='celebrate'?'scel':'sgrd';
+    const mIcon=wk.msType==='check'?'ti-checklist':wk.msType==='celebrate'?'ti-confetti':'ti-certificate';
+    const mT=wk.msType==='check'?'Progress Check':wk.msType==='celebrate'?'Milestone Celebration':'Graduation Assessment';
+    sessions.push({id:'ms',t:mT,ti:'Complete today',cls:mCls,icon:mIcon,ms:true,
+      ex:[x(`${wk.wk}-ms1`,wk.msTitle,'recall','review','Review criteria below — check off each one honestly as a team.','20 min',null)]});
+  } else {
+    sessions.push({id:'e',t:'Evening',ti:'6:00–6:10 PM',cls:'se',icon:'ti-moon',ex:src.e.map((e,i)=>({...e,id:`${wk.wk}-${D}-e${i}`}))});
+  }
+  return{d:D,th,ms,sessions};
+}
+function dayExs(wi,di){let o=[];getDay(wi,di).sessions.forEach(s=>s.ex.forEach(e=>o.push(e)));return o}
+function dayDone(wi,di){return dayExs(wi,di).filter(e=>done[e.id]).length}
+function allExs(){let o=[];WKS.forEach((_,wi)=>{for(let di=0;di<7;di++)dayExs(wi,di).forEach(e=>o.push(e))});return o}
+
+// ─── PROGRESS BAR ─────────────────────────────────────────
+function updProg(){
+  const exs=dayExs(cWk,cDay),t=exs.length,d=exs.filter(e=>done[e.id]).length;
+  document.getElementById('pt').textContent=`${d} / ${t} exercises`;
+  document.getElementById('pf').style.width=`${t?Math.round(d/t*100):0}%`;
+  const all=allExs(),dn=all.filter(e=>done[e.id]).length;
+  document.getElementById('of').style.width=`${Math.round(dn/all.length*100)}%`;
+  document.getElementById('ot').textContent=`Day ${cWk*7+cDay+1} of 84`;
+  document.getElementById('db').textContent=`Wk ${cWk+1} · Day ${cDay+1}`;
+  document.getElementById('hs').textContent=`Week ${cWk+1} · ${WKS[cWk].theme}`;
+}
+
+// ─── RENDER TODAY ─────────────────────────────────────────
+function renderToday(){
+  const day=getDay(cWk,cDay),c=document.getElementById('ct');c.innerHTML='';
+  if(day.ms){
+    const el=document.createElement('div');el.className=`msc ${day.ms.type}`;
+    const icon=day.ms.type==='check'?'ti-checklist':day.ms.type==='celebrate'?'ti-confetti':'ti-certificate';
+    el.innerHTML=`<div class="mst"><i class="ti ${icon}"></i>${day.ms.title}</div>
+      <div class="mscr">${day.ms.criteria.map((cr,i)=>`${i+1}. ${cr}`).join('<br>')}</div>`;
+    c.appendChild(el);
+  }
+  day.sessions.forEach(s=>{
+    if(s.ms)return;
+    const isO=!!open[s.id],dc=s.ex.filter(e=>done[e.id]).length;
+    const el=document.createElement('div');el.className=`sess ${s.cls}`;
+    el.innerHTML=`<div class="sh" onclick="togSess('${s.id}')">
+      <div class="sl"><div class="si"><i class="ti ${s.icon}"></i></div>
+        <div><div class="stl">${s.t}</div><div class="sti">${s.ti}</div></div>
+      </div>
+      <div class="sr2"><span class="sc">${dc}/${s.ex.length}</span>
+        <i class="ti ti-chevron-down ch ${isO?'op':''}"></i>
+      </div></div>
+    ${isO?`<div class="exl">${s.ex.map(ex=>`<div class="ex">
+      <div class="eck ${done[ex.id]?'dn':''}" onclick="togEx('${ex.id}')">
+        ${done[ex.id]?'<i class="ti ti-check" style="font-size:12px"></i>':''}
+      </div>
+      <div class="eb">
+        <div class="et ${done[ex.id]?'dn':''}">${ex.title}</div>
+        <div class="ed">${ex.desc}</div>
+        <div class="ef">
+          <span class="edu"><i class="ti ti-clock" style="font-size:11px"></i>${ex.dur}</span>
+          <span class="ftag ${TC[ex.tag]||'tv'}">${ex.tl}</span>
+          ${ex.v?`<a href="${ex.v.u}" target="_blank" rel="noopener" class="evid"><i class="ti ti-player-play" style="font-size:11px"></i><span class="esrc">${ex.v.s}</span></a>`:''}
+        </div>
+      </div></div>`).join('')}</div>`:''}`;
+    c.appendChild(el);
+  });
+}
+function togEx(id){done[id]=!done[id];updProg();renderToday();renderWeek();saveProgress()}
+function togSess(id){open[id]=!open[id];renderToday()}
+
+// ─── RENDER WEEK ──────────────────────────────────────────
+function renderWeek(){
+  const c=document.getElementById('cw');
+  const grid=Array.from({length:7},(_,i)=>{
+    const day=getDay(cWk,i);
+    const mt=day.ms?day.ms.type:null;
+    const mc=mt==='check'?'chkd':mt==='celebrate'?'celd':mt==='grad'?'grdd':'';
+    const dd=dayDone(cWk,i),dt=dayExs(cWk,i).length;
+    const isDone=dd===dt&&dt>0;
+    return`<div class="wd ${i===cDay?'sel':''} ${isDone&&i!==cDay?'done-d':''} ${mc}" onclick="goDay(${i})">
+      <div class="wdn">${i+1}</div>
+      <div class="wdl">${isDone?'✓':mt==='check'?'✦':mt==='celebrate'?'★':mt==='grad'?'🎓':'D'+(i+1)}</div>
+    </div>`;
+  }).join('');
+  const focus=[
+    {icon:'ti-run',bg:V.bl||'#E6F1FB',col:'#185FA5',bg2:'#E6F1FB',t:'Come when called',steps:['Call name ONCE — never repeat while pup ignores you','Run away from pup when calling — triggers the chase instinct','Jackpot every arrival: 3–4 treats in a row, not just one','Never call to scold or end fun — recall must always predict good things']},
+    {icon:'ti-trending-up',bg2:'#FAEEDA',col:'#854F0B',t:'Stop jumping',steps:['Turn back completely — arms crossed, zero eye contact, zero words','Four paws on floor = calm treat — every person, every greeting, every time','Sit is the incompatible behavior — teach it as the default greeting','One inconsistent household member resets all progress']},
+    {icon:'ti-tooth',bg2:'#FAECE7',col:'#993C1D',t:'Stop nipping',steps:['Yelp "ouch!" + freeze completely when teeth touch skin','Remove all attention for 10–20 seconds, then resume calmly','Redirect to toy — animate it to make it exciting','Three bites = end play and leave the room for 20 seconds']},
+    {icon:'ti-home-2',bg2:'#EAF3DE',col:'#3B6D11',t:'Potty signaling',steps:['Bell touch before every single outdoor outing — no exceptions','Outside immediately after waking, eating, and playing','Celebrate outdoor elimination within 3 seconds of it happening','Accident inside? Clean up without any reaction — punishment backfires']},
+    {icon:'ti-door',bg2:'#EEEDFE',col:'#534AB7',t:'Door barking',steps:['Weeks 1–2: doorbell = treat shower only — change the emotion first','Week 3+: doorbell → go to place mat → reward; no barking required','Never yell "quiet!" — from pup\'s view you are barking along with them','Catch it early — redirect before pup fixates on the trigger']},
+  ];
+  c.innerHTML=`<div class="slbl">Week ${cWk+1} of 12 — tap any day</div>
+  <div class="wgr">${grid}</div>
+  <div class="grad-box">
+    <div class="grad-box-t"><i class="ti ti-certificate"></i>Graduation Criteria</div>
+    <div class="grad-box-c">
+      1. <strong>Recall:</strong> first call in 3 outdoor locations, off long line<br>
+      2. <strong>Potty:</strong> zero accidents 30 days + bell self-initiated 80%+<br>
+      3. <strong>No biting:</strong> zero skin contact for 21 consecutive days<br>
+      4. <strong>No jumping:</strong> four-paws all greetings, 14 consecutive days<br>
+      5. <strong>Door:</strong> silent mat for 10 consecutive real visitors
+    </div>
+  </div>
+  <div class="slbl" style="margin-top:.5rem">Training rules</div>
+  ${focus.map(f=>`<div class="foc">
+    <div class="fot"><div class="icon-wrap" style="background:${f.bg2}"><i class="ti ${f.icon}" style="font-size:14px;color:${f.col}"></i></div>${f.t}</div>
+    <div class="fos">${f.steps.map((s,i)=>`${i+1}. ${s}`).join('<br>')}</div>
+  </div>`).join('')}`;
+}
+
+// ─── NAV ──────────────────────────────────────────────────
+function goDay(i){cDay=i;open={m:true};updProg();renderToday();renderWeek();saveProgress();window.scrollTo(0,0)}
+function goWk(i){cWk=i;cDay=0;open={m:true};updProg();renderToday();renderWeek();renderWkSel();saveProgress();window.scrollTo(0,0)}
+
+function renderWkSel(){
+  const c=document.getElementById('wsel');c.innerHTML='';
+  WKS.forEach((wk,i)=>{
+    const mc=wk.msType==='check'?'haschk':wk.msType==='celebrate'?'hascel':wk.msType==='grad'?'hasgrd':'';
+    const btn=document.createElement('div');
+    btn.className=`wp ${i===cWk?'cur':''} ${mc}`;
+    btn.textContent=`W${wk.wk}`;btn.onclick=()=>goWk(i);
+    c.appendChild(btn);
+  });
+}
+
+// ─── TIPS ─────────────────────────────────────────────────
+function renderTips(){
+  const tips=[
+    {icon:'ti-run',bg:'#E6F1FB',col:'#185FA5',t:'Recall — come when called',pri:true,
+     rules:[{n:'1.',t:'One call only. If pup ignores, the name loses value. Wait, or move closer.'},
+            {n:'2.',t:'Run away from pup when calling — movement triggers the chase instinct.'},
+            {n:'3.',t:'Recall always predicts something wonderful. Never call to end fun or correct.'},
+            {n:'4.',t:'Jackpot on arrival: 3–4 treats in a row, not just one.'}],v:V.rf,vl:'McCann Dogs — puppy recall step-by-step'},
+    {icon:'ti-tooth',bg:'#FAECE7',col:'#993C1D',t:'Nipping & biting',pri:true,
+     rules:[{n:'1.',t:'"Ouch!" + freeze completely when teeth touch skin.'},
+            {n:'2.',t:'After 10–20 sec, calmly redirect to a toy and animate it.'},
+            {n:'3.',t:'Three bites = session ends. Leave the room for 20 seconds.'},
+            {n:'4.',t:'Never use hands as toys. Bernedoodles love tug — always have one handy.'}],v:V.by,vl:'Kikopup — stop puppy biting (handling games)'},
+    {icon:'ti-trending-up',bg:'#FAEEDA',col:'#854F0B',t:'Jumping on people',pri:true,
+     rules:[{n:'1.',t:'Turn back completely — arms crossed, zero eye contact, no words.'},
+            {n:'2.',t:'Four paws on floor = calm treat. High energy greetings invite jumping.'},
+            {n:'3.',t:'Every person who gives attention when pup jumps resets all progress.'},
+            {n:'4.',t:'Ask for sit before every greeting once pup knows the command.'}],v:V.jz,vl:'McCann Dogs — stop jumping in 4 steps'},
+    {icon:'ti-home-2',bg:'#EAF3DE',col:'#3B6D11',t:'Potty training & bell signal',pri:false,
+     rules:[{n:'1.',t:'Outside immediately after: waking, eating, playing, and every 1.5–2 hrs.'},
+            {n:'2.',t:'Bell touch + your chosen word before every single outing. No shortcuts.'},
+            {n:'3.',t:'Accident inside: clean up without any reaction. Punishment backfires.'},
+            {n:'4.',t:'When pup nudges bell unprompted — drop everything, go outside, jackpot.'}],v:V.pt,vl:'McCann Dogs — complete puppy potty training'},
+    {icon:'ti-door',bg:'#EEEDFE',col:'#534AB7',t:'Barking at the door',pri:false,
+     rules:[{n:'1.',t:'Weeks 1–2: every doorbell = treat shower. Change the emotion first.'},
+            {n:'2.',t:'Week 3+: doorbell → place mat → reward. Teach the alternative behavior.'},
+            {n:'3.',t:'Never yell "quiet!" — from pup\'s view you are barking too.'},
+            {n:'4.',t:'Interrupt the bark early — redirect before pup fixates on the trigger.'}],v:V.db,vl:'Stop barking at doorbell — full guide'},
+  ];
+  document.getElementById('ck').innerHTML=`
+    <div class="trc">
+      <div class="trt"><i class="ti ti-star"></i>You haven't found the magic treat yet</div>
+      <div class="trd">Start Day 1 with: plain cooked chicken, tiny mozzarella pieces, freeze-dried beef liver. Use your winner in the hardest situations. Save kibble for easy indoor wins.</div>
+    </div>
+    <div class="src-info">
+      <strong>Video sources:</strong> Kikopup (Emily Larlham) for recall and bite — content-dense, no product ads. McCann Dogs for jumping, potty, sit, stay, and door training.
+    </div>
+    <div class="slbl">Quick reference by behavior</div>
+    ${tips.map(tip=>`<div class="tc">
+      <div class="th3">
+        <div class="ti3" style="background:${tip.bg}"><i class="ti ${tip.icon}" style="font-size:16px;color:${tip.col}"></i></div>
+        <div class="ttl">${tip.t}</div>
+        ${tip.pri?`<span class="ftag" style="background:${tip.bg};color:${tip.col}">priority</span>`:''}
+      </div>
+      <div class="tb3">
+        ${tip.rules.map(r=>`<div class="trule"><span class="trn">${r.n}</span><span>${r.t}</span></div>`).join('')}
+        <a href="${tip.v.u}" target="_blank" rel="noopener" class="tvid"><i class="ti ti-player-play" style="font-size:12px"></i>${tip.vl}</a>
+      </div>
+    </div>`).join('')}`;
+}
+
+function stab(t){
+  ['t','w','k'].forEach(x=>{
+    document.getElementById('c'+x).style.display=x===t?'block':'none';
+    document.getElementById('t'+x).className='tab'+(x===t?' cur':'');
+  });
+}
+
+// ─── INIT ─────────────────────────────────────────────────
+loadProgress();
+renderWkSel();
+updProg();
+renderToday();
+renderWeek();
+renderTips();
+</script>
+</body>
+</html>
